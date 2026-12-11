@@ -66,7 +66,7 @@
 ## Структура проекта
 
 ```text
-can-dht-lab/
+berendeev_lab2_CAN/
 ├── configs/
 │   └── config.json           # Конфигурация параметров Варианта 7
 ├── src/
